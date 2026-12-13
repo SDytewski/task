@@ -1,0 +1,14 @@
+{
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "cypress": "^16.5.1",
+    "typescript": "^7.0.2"
+  },
+  "name": "taskmaker-e2e",
+  "scripts": {
+    "test": "cypress run",
+    "open": "cypress open --e2e",
+    "typecheck": "tsc --noEmit"
+  },
+  "private": true
+}
